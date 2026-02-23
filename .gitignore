@@ -1,0 +1,33 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Laravel / PHP API
+infokegiatan-api/vendor/
+infokegiatan-api/.env
+infokegiatan-api/storage/logs/*.log
+infokegiatan-api/storage/framework/cache/
+infokegiatan-api/storage/framework/sessions/
+infokegiatan-api/storage/framework/views/
+infokegiatan-api/bootstrap/cache/
